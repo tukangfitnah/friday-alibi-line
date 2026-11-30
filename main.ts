@@ -1,3 +1,4 @@
+// Output contract: entry.txt holds the line exactly — 94 bytes, no trailing newline.
 // The Friday Afternoon Alibi: the entry is one line, the excuse an AI
 // agent gives its human after breaking something on a Friday afternoon.
 //
